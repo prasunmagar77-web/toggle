@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+body {
+ background-color: black;
+ color: white;
+}
+
+.ligth
+{
+    --bg-color: #ffffff;
+  --text-color: #000000;
+}
+
+.dark {
+  --bg-color: #1a1a1a;
+  --text-color: #f0f0f0;
+}
